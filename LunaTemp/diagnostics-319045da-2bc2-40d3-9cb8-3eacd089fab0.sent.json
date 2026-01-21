@@ -1,0 +1,255 @@
+{
+  "BuildID": "319045da-2bc2-40d3-9cb8-3eacd089fab0",
+  "Command": "project:build",
+  "ProjectID": "ca6daad6b3dbb14498d6b6ed5b77500d",
+  "ProjectStateHash": "6a674fa823eac74091395567b92fdf86cbf143659dc8c1764a92407ff9cfce31",
+  "StageCompletedAt": 3,
+  "EarliestFatalError": 3,
+  "StartTime": 1769007856345,
+  "EndTime": 1769007872983,
+  "PlaygroundUserID": 21316,
+  "OperatingSystem": "win32",
+  "UnityPackageID": null,
+  "TargetPlatform": "develop",
+  "UnityVersion": "2022.3.62f2",
+  "LunaVersion": "7.0.0",
+  "LogCount": 10,
+  "Logs": [
+    {
+      "LogID": "3f0256ac-b9a3-440a-8309-5872b15fcc82",
+      "Order": 7,
+      "Timestamp": 1769007873184,
+      "Stage": 3,
+      "ErrorType": 1,
+      "ErrorCode": "LP3006",
+      "Description": "You are not using the Luna API: Playable.InstallFullGame",
+      "Details": [
+        "You are not using the Luna API: Playable.InstallFullGame. Some ad networks require these calls. Please add these calls to ensure your playable works on all ad networks. Check documentation for more information."
+      ],
+      "DescriptionValues": [
+        "Playable",
+        "InstallFullGame"
+      ],
+      "DetailsValues": [
+        "Playable",
+        "InstallFullGame"
+      ],
+      "LogCount": 1,
+      "LinePosition": null,
+      "FilePath": "",
+      "ClassName": "",
+      "MemberName": "",
+      "Severity": 0
+    },
+    {
+      "LogID": "05aa06f4-2bc2-4a40-bb9f-c40d4fbde7a6",
+      "Order": 7,
+      "Timestamp": 1769007873188,
+      "Stage": 3,
+      "ErrorType": 1,
+      "ErrorCode": "LP3015",
+      "Description": "You are not the Game Ended API: LifeCycle.GameEnded",
+      "Details": [
+        "You are not using the Game Ended API: LifeCycle.GameEnded. Some ad networks require this call, please add the event to avoid the ad being rejected."
+      ],
+      "DescriptionValues": [
+        "LifeCycle",
+        "GameEnded"
+      ],
+      "DetailsValues": [
+        "LifeCycle",
+        "GameEnded"
+      ],
+      "LogCount": 1,
+      "LinePosition": null,
+      "FilePath": "",
+      "ClassName": "",
+      "MemberName": "",
+      "Severity": 0
+    },
+    {
+      "LogID": "368d2ae8-1aaa-4751-853b-cf7ab28696fd",
+      "Order": 7,
+      "Timestamp": 1769007873191,
+      "Stage": 3,
+      "ErrorType": 3,
+      "ErrorCode": "LP3007",
+      "Description": "You are not using any custom events",
+      "Details": [
+        "You are not using any custom events. It is recommended to use custom events to have a better understanding of the playable."
+      ],
+      "DescriptionValues": [
+        ""
+      ],
+      "DetailsValues": [
+        ""
+      ],
+      "LogCount": 1,
+      "LinePosition": null,
+      "FilePath": "",
+      "ClassName": "",
+      "MemberName": "",
+      "Severity": 0
+    },
+    {
+      "LogID": "d7e3908d-dcba-492c-bc9b-3b95e474e3ae",
+      "Order": 7,
+      "Timestamp": 1769007873191,
+      "Stage": 3,
+      "ErrorType": 3,
+      "ErrorCode": "LP3011",
+      "Description": "You are not using any LunaPlaygroundFields attributes.",
+      "Details": [
+        "You are not using any LunaPlaygroundFields attributes, it allows you to configure your playable to different concepts to find the best variation, which can drastically improve playable performance on all ad networks."
+      ],
+      "DescriptionValues": null,
+      "DetailsValues": null,
+      "LogCount": 1,
+      "LinePosition": null,
+      "FilePath": "",
+      "ClassName": "",
+      "MemberName": "",
+      "Severity": 0
+    },
+    {
+      "LogID": "75ee8543-9b39-42d8-aeb4-c9fc158a7959",
+      "Order": 0,
+      "Timestamp": 1769007858927,
+      "Stage": 1,
+      "ErrorType": 2,
+      "ErrorCode": "LP1014",
+      "Description": "We recommend running Runtime Analysis to find and remove all unused code",
+      "Details": [
+        "Navigate to the Runtime Analysis → Code tab to enable code stripping. Before uploading the playable, please make sure to have played all scenario’s of the playable in a development build to make Runtime Analysis work properly."
+      ],
+      "DescriptionValues": [],
+      "DetailsValues": [],
+      "LogCount": 1,
+      "LinePosition": 0,
+      "FilePath": "",
+      "ClassName": "",
+      "MemberName": "",
+      "Severity": 0
+    },
+    {
+      "LogID": "d42a5c73-11b3-41ec-bb28-52b2c071dc86",
+      "Order": 1,
+      "Timestamp": 1769007872983,
+      "Stage": 3,
+      "ErrorType": 0,
+      "ErrorCode": "CS1501",
+      "Description": "No overload for method 'TrySetCanceled' takes 1 arguments",
+      "Details": [
+        "tcs.TrySetCanceled(cancellationToken);"
+      ],
+      "DescriptionValues": [
+        ""
+      ],
+      "DetailsValues": [
+        ""
+      ],
+      "LogCount": 1,
+      "LinePosition": 119,
+      "FilePath": "E:\\Projects\\TestLuna\\LunaTemp\\Assemblies\\stage_2\\decompiled\\Tori\\Extensions\\UnityTask.cs",
+      "ClassName": "",
+      "MemberName": "",
+      "Severity": 1
+    },
+    {
+      "LogID": "537c51df-05f0-4658-b949-baeffdc7b7bf",
+      "Order": 2,
+      "Timestamp": 1769007872983,
+      "Stage": 3,
+      "ErrorType": 0,
+      "ErrorCode": "CS1501",
+      "Description": "No overload for method 'TrySetCanceled' takes 1 arguments",
+      "Details": [
+        "tcs.TrySetCanceled(cancellationToken);"
+      ],
+      "DescriptionValues": [
+        ""
+      ],
+      "DetailsValues": [
+        ""
+      ],
+      "LogCount": 1,
+      "LinePosition": 133,
+      "FilePath": "E:\\Projects\\TestLuna\\LunaTemp\\Assemblies\\stage_2\\decompiled\\Tori\\Extensions\\UnityTask.cs",
+      "ClassName": "",
+      "MemberName": "",
+      "Severity": 1
+    },
+    {
+      "LogID": "f67052c6-8b13-44f8-8874-a40f2406c8b1",
+      "Order": 3,
+      "Timestamp": 1769007872983,
+      "Stage": 3,
+      "ErrorType": 0,
+      "ErrorCode": "CS1501",
+      "Description": "No overload for method 'TrySetCanceled' takes 1 arguments",
+      "Details": [
+        "tcs.TrySetCanceled(cancellationToken);"
+      ],
+      "DescriptionValues": [
+        ""
+      ],
+      "DetailsValues": [
+        ""
+      ],
+      "LogCount": 1,
+      "LinePosition": 195,
+      "FilePath": "E:\\Projects\\TestLuna\\LunaTemp\\Assemblies\\stage_2\\decompiled\\Tori\\Extensions\\UnityTask.cs",
+      "ClassName": "",
+      "MemberName": "",
+      "Severity": 1
+    },
+    {
+      "LogID": "7c6a9539-5f39-4dc7-b438-d3d4db3bc3a0",
+      "Order": 4,
+      "Timestamp": 1769007872983,
+      "Stage": 3,
+      "ErrorType": 0,
+      "ErrorCode": "CS1501",
+      "Description": "No overload for method 'TrySetCanceled' takes 1 arguments",
+      "Details": [
+        "tcs.TrySetCanceled(cancellationToken);"
+      ],
+      "DescriptionValues": [
+        ""
+      ],
+      "DetailsValues": [
+        ""
+      ],
+      "LogCount": 1,
+      "LinePosition": 216,
+      "FilePath": "E:\\Projects\\TestLuna\\LunaTemp\\Assemblies\\stage_2\\decompiled\\Tori\\Extensions\\UnityTask.cs",
+      "ClassName": "",
+      "MemberName": "",
+      "Severity": 1
+    },
+    {
+      "LogID": "040155cb-2efc-470e-aedb-85d2957b0dae",
+      "Order": 5,
+      "Timestamp": 1769007872983,
+      "Stage": 3,
+      "ErrorType": 0,
+      "ErrorCode": "CS1501",
+      "Description": "No overload for method 'TrySetCanceled' takes 1 arguments",
+      "Details": [
+        "tcs.TrySetCanceled(cancellationToken);"
+      ],
+      "DescriptionValues": [
+        ""
+      ],
+      "DetailsValues": [
+        ""
+      ],
+      "LogCount": 1,
+      "LinePosition": 243,
+      "FilePath": "E:\\Projects\\TestLuna\\LunaTemp\\Assemblies\\stage_2\\decompiled\\Tori\\Extensions\\UnityTask.cs",
+      "ClassName": "",
+      "MemberName": "",
+      "Severity": 1
+    }
+  ]
+}
